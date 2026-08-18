@@ -23,3 +23,10 @@ The application allows users to add customers to a queue, manage their service s
 - Tailwind CSS
 - Vite
 - React Icons
+
+## Screenshot
+
+![Queue Management initial](./screenshots/initial.png)
+![after adding cusomer](./screenshots/customeradd.png)
+![when we click on serve button ,status change to serving and button changed to complete](./screenshots/serve.png)
+![when we click on complete button ,status change to completed and showing only remove button and when we click on remove it delete customer](./screenshots/complete.png)
